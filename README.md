@@ -17,8 +17,11 @@
 Запуск модели
 
 ollama pull qwen2.5:3b
+
 ollama run qwen2.5:3b
+
 API
+
 Локальный API: http://localhost:11434
 
 Для проверки использовал Invoke-RestMethod в PowerShell.
